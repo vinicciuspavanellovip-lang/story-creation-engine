@@ -1,4 +1,4 @@
-// Story Creation Engine drawing kit: flat cartoon, no outlines. Every function returns an SVG string.
+// Story Creation Engine drawing kit: flat cartoon, no outlines. Every function returns an SVG string. | by @ihpavanello (instagram.com/ihpavanello)
 // World coordinates: 1080x1920 (9:16). Characters: origin at the feet.
 export const rng = (seed = 7) => () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
 

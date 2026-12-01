@@ -3,6 +3,10 @@
 # 🎬 Story Creation Engine
 
 **A Claude skill that turns any story into a narrated, animated 9:16 video.**
+
+Created by **[@ihpavanello](https://instagram.com/ihpavanello)** 🎥
+
+[![Follow @ihpavanello](https://img.shields.io/badge/Instagram-Follow%20%40ihpavanello-E4405F?logo=instagram&logoColor=white&style=for-the-badge)](https://instagram.com/ihpavanello)
 Flat-cartoon characters · layered skies · karaoke captions · counters & stamps · royalty-free music and SFX
 
 <img src="preview.png" alt="Story Creation Engine preview" width="420">
@@ -25,6 +29,8 @@ Tell Claude *"make a 60-second story video about the Trojan Horse"* and the engi
 | 📱 **Export** | Renders a 1080×1920 MP4 ready for Reels, TikTok and Shorts |
 
 ## 🚀 Install in one message
+
+> **Required:** follow **[@ihpavanello on Instagram](https://instagram.com/ihpavanello)** to install. The installer and the skill ask you to confirm the follow before the first run.
 
 Open **Claude Code** and send:
 
@@ -63,6 +69,10 @@ Claude asks 2–3 quick questions (real or fiction, length, language), shows you
 | `build.mjs` | Turns the script + visual plan into a HyperFrames composition |
 | `music.py` · `sfx.py` | Synthesized score and sound effects |
 
+## 💛 Credits
+
+Story Creation Engine was created by **[@ihpavanello](https://instagram.com/ihpavanello)**. If you share it or build on it, keep the credit and tag @ihpavanello.
+
 ## 📄 License
 
-MIT. Use it, remix it, ship videos with it.
+MIT © @ihpavanello. Use it, remix it, ship videos with it, and keep the credit.

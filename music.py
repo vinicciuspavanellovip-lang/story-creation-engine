@@ -1,4 +1,4 @@
-# Story Creation Engine - royalty-free synthesized score: dark low pad in D minor,
+# Story Creation Engine - royalty-free synthesized score: dark low pad in D minor, | by @ihpavanello (instagram.com/ihpavanello)
 # drum pulse during battle sections and an optional swell. Usage:
 #   python music.py <out.wav> <duration_s> [battle_start battle_end]
 import sys, wave

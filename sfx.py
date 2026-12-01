@@ -1,4 +1,4 @@
-# Story Creation Engine - royalty-free synthesized sound effects (2-3 variations each).
+# Story Creation Engine - royalty-free synthesized sound effects (2-3 variations each). | by @ihpavanello (instagram.com/ihpavanello)
 # Usage: python sfx.py <out-folder>   (build.mjs reads <story>/sfx/*.wav)
 # Writes 48 kHz stereo WAV files.
 import sys, os, wave

@@ -1,4 +1,4 @@
-# Story Creation Engine - narration + timings.
+# Story Creation Engine - narration + timings. | by @ihpavanello (instagram.com/ihpavanello)
 # Usage: python voice.py <story-folder> [voice]   (default voice: en-US-GuyNeural; e.g. pt-BR-AntonioNeural)
 # Reads  <story>/script.json  {"scenes":[{"id":"c01","text":"..."}], "highlights":[...]}
 # Writes <story>/video/assets/audio/narracao.wav, palavras.json (word timings), cenas.json (scene timings),

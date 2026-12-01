@@ -1,4 +1,4 @@
-// Story Creation Engine - builds the 9:16 HyperFrames video (1080x1920) from:
+// Story Creation Engine - builds the 9:16 HyperFrames video (1080x1920) from: | by @ihpavanello (instagram.com/ihpavanello)
 //   <story>/roteiro.json, cenas.json, palavras.json (from voice.py) and visual.json (the plan for each scene)
 // Usage: node build.mjs <story>   -> <story>/hf/index.html (+ copies narration, music and sfx)
 import { readFileSync, writeFileSync, mkdirSync, copyFileSync, existsSync, statSync } from "node:fs";
